@@ -1,0 +1,6 @@
+# Never send build output into the image build: the Dockerfile must compile
+# from source, so a single-stage COPY of a local jar fails everywhere, not
+# only on clean clones (STAM-458).
+**/target/
+.git/
+helm/
